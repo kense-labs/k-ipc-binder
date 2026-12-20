@@ -1,4 +1,4 @@
-namespace core;
+namespace ipc_binder_core;
 
 import std;
 

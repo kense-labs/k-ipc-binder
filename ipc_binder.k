@@ -1,7 +1,7 @@
 namespace ipc_binder;
 
 import std;
-import .internal.core;
+import .internal.ipc_binder_core;
 
 struct BinderNode {
     alive:      bool = true,
@@ -26,7 +26,7 @@ fn transact(b: BinderNode&, code: i64, parcel_bytes: i64, oneway: bool) -> Trans
     if !b.alive {
         return TransactResult { ok: false, rc: 1, .. };
     }
-    if !core::code_valid(code) {
+    if !ipc_binder_core::code_valid(code) {
         return TransactResult { ok: false, rc: 2, .. };
     }
     if parcel_bytes < 0 || parcel_bytes > b.max_parcel {

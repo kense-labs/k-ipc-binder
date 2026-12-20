@@ -1,6 +1,6 @@
 package {
     name = "ipc_binder"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1109 K 移动系统消息接口 (系统互操作 / 进程间通信)"
