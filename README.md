@@ -1,6 +1,6 @@
 # k-ipc-binder
 
-K1109 · 移动系统消息接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1109 · 移动系统消息接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 移动系统 Binder 事务接口模型，强制 Parcel 大小上限与事务码范围，对端死亡时返回 DEAD_OBJECT。
 
@@ -11,7 +11,7 @@ K1109 · 移动系统消息接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE)
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ipc_binder;`：
 
 ```sh
-k add kense-labs/k-ipc-binder --version "^0.1.0"
+k add kense-labs/k-ipc-binder --version "^0.1.1"
 k lock
 k audit
 ```
