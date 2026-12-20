@@ -1,0 +1,8 @@
+{
+  "scope": "移动系统 Binder 事务接口模型，强制 Parcel 大小上限与事务码范围，对端死亡时返回 DEAD_OBJECT。",
+  "domain": "对端存活标志、事务码与 Parcel 字节数共 36 组事务分发验证。",
+  "mutant": [
+    "    if parcel_bytes < 0 || parcel_bytes > b.max_parcel {",
+    "    if parcel_bytes < 0 || parcel_bytes >= b.max_parcel {"
+  ]
+}
