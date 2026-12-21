@@ -16,13 +16,13 @@ struct TransactResult {
     oneway: bool = false,
 }
 
-fn binder_diagnostic(rc: i64) -> const u8[:] {
+inline fn binder_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "DEAD_OBJECT: remote binder node exited"; }
     return "invalid transaction code or parcel exceeds binder buffer";
 }
 
-fn transact(b: BinderNode&, code: i64, parcel_bytes: i64, oneway: bool) -> TransactResult {
+inline fn transact(b: BinderNode&, code: i64, parcel_bytes: i64, oneway: bool) -> TransactResult {
     if !b.alive {
         return TransactResult { ok: false, rc: 1, .. };
     }
